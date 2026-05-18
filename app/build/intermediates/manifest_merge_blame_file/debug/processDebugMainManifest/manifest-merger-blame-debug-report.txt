@@ -1,0 +1,236 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.BluetoothAndroidApplication"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+11-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:6:5-77
+11-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:6:22-74
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+12-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:7:5-93
+12-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:7:22-91
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+13-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:8:5-91
+13-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:8:22-89
+14    <uses-permission android:name="android.permission.BLUETOOTH" />
+14-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:9:5-68
+14-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:9:22-65
+15    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+15-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:10:5-74
+15-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:10:22-71
+16    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+16-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:11:5-76
+16-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:11:22-73
+17    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+17-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:12:5-73
+17-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:12:22-70
+18    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+18-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:13:5-79
+18-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:13:22-76
+19    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+19-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:14:5-84
+19-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:14:22-82
+20    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+20-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:15:5-78
+20-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:15:22-75
+21    <uses-permission android:name="android.permission.INTERNET" />
+21-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:16:5-66
+21-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:16:22-64
+22    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+22-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:17:5-79
+22-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:17:22-77
+23    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+23-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:18:5-74
+23-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:18:22-72
+24    <uses-permission
+24-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:19:5-106
+25        android:name="android.permission.READ_EXTERNAL_STORAGE"
+25-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:19:22-77
+26        android:maxSdkVersion="32" />
+26-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:19:78-104
+27    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+27-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:20:5-71
+27-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:20:22-68
+28    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+28-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:21:5-88
+28-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:21:22-85
+29
+30    <permission
+30-->[androidx.core:core:1.16.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\21d9844f62129b7b994836c04a2dcbee\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+31        android:name="com.example.BluetoothAndroidApplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.16.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\21d9844f62129b7b994836c04a2dcbee\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.16.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\21d9844f62129b7b994836c04a2dcbee\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.example.BluetoothAndroidApplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.16.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\21d9844f62129b7b994836c04a2dcbee\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.16.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\21d9844f62129b7b994836c04a2dcbee\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+35
+36    <application
+36-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:23:5-61:19
+37        android:allowBackup="true"
+37-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:24:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.16.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\21d9844f62129b7b994836c04a2dcbee\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+39        android:dataExtractionRules="@xml/data_extraction_rules"
+39-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:25:9-65
+40        android:debuggable="true"
+41        android:extractNativeLibs="false"
+42        android:fullBackupContent="@xml/backup_rules"
+42-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:26:9-54
+43        android:icon="@mipmap/ic_launcher"
+43-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:27:9-43
+44        android:label="@string/app_name"
+44-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:28:9-41
+45        android:requestLegacyExternalStorage="true"
+45-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:31:9-52
+46        android:roundIcon="@mipmap/ic_launcher_round"
+46-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:29:9-54
+47        android:supportsRtl="true"
+47-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:30:9-35
+48        android:testOnly="true"
+49        android:theme="@style/Theme.AppCompat" >
+49-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:32:9-47
+50        <activity
+50-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:33:9-44:20
+51            android:name="com.example.BluetoothAndroidApplication.MainActivity"
+51-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:34:13-41
+52            android:exported="true"
+52-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:35:13-36
+53            android:label="@string/app_name"
+53-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:37:13-45
+54            android:launchMode="singleTask"
+54-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:36:13-44
+55            android:theme="@style/Theme.AppCompat" >
+55-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:38:13-51
+56            <intent-filter>
+56-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:39:13-43:29
+57                <action android:name="android.intent.action.MAIN" />
+57-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:40:17-69
+57-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:40:25-66
+58
+59                <category android:name="android.intent.category.LAUNCHER" />
+59-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:42:17-77
+59-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:42:27-74
+60            </intent-filter>
+61        </activity>
+62        <activity
+62-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:45:9-47:38
+63            android:name="com.example.BluetoothAndroidApplication.DiscoverableActivity"
+63-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:45:19-55
+64            android:enabled="true"
+64-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:46:13-35
+65            android:exported="true" />
+65-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:47:13-36
+66
+67        <receiver
+67-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:48:9-54:20
+68            android:name="com.example.BluetoothAndroidApplication.AdbCommandReceiver"
+68-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:49:13-47
+69            android:exported="true" >
+69-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:50:13-36
+70            <intent-filter>
+70-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:51:13-53:29
+71                <action android:name="com.example.BluetoothAndroidApplication.receiveArgument" />
+71-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:52:17-97
+71-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:52:25-95
+72            </intent-filter>
+73        </receiver>
+74
+75        <service
+75-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:55:9-60:58
+76            android:name="com.example.BluetoothAndroidApplication.BluetoothService"
+76-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:56:13-45
+77            android:exported="false"
+77-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:57:13-37
+78            android:foregroundServiceType="connectedDevice"
+78-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:59:13-60
+79            android:requestLegacyExternalStorage="true" />
+79-->C:\Users\Administrator\Music\BluetoothAndroidApplication\app\src\main\AndroidManifest.xml:58:13-56
+80
+81        <activity
+81-->[androidx.compose.ui:ui-tooling-android:1.7.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\13af6f7466a9035550cc4d9a5e91d638\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+82            android:name="androidx.compose.ui.tooling.PreviewActivity"
+82-->[androidx.compose.ui:ui-tooling-android:1.7.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\13af6f7466a9035550cc4d9a5e91d638\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+83            android:exported="true" />
+83-->[androidx.compose.ui:ui-tooling-android:1.7.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\13af6f7466a9035550cc4d9a5e91d638\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+84        <activity
+84-->[androidx.compose.ui:ui-test-manifest:1.7.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\03969334c47ef16026cb35cf0effc666\transformed\ui-test-manifest-1.7.0\AndroidManifest.xml:23:9-25:39
+85            android:name="androidx.activity.ComponentActivity"
+85-->[androidx.compose.ui:ui-test-manifest:1.7.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\03969334c47ef16026cb35cf0effc666\transformed\ui-test-manifest-1.7.0\AndroidManifest.xml:24:13-63
+86            android:exported="true" />
+86-->[androidx.compose.ui:ui-test-manifest:1.7.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\03969334c47ef16026cb35cf0effc666\transformed\ui-test-manifest-1.7.0\AndroidManifest.xml:25:13-36
+87
+88        <provider
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\83f2438f50472f33432113b9f5419c7f\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+89            android:name="androidx.startup.InitializationProvider"
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\83f2438f50472f33432113b9f5419c7f\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+90            android:authorities="com.example.BluetoothAndroidApplication.androidx-startup"
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\83f2438f50472f33432113b9f5419c7f\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+91            android:exported="false" >
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\83f2438f50472f33432113b9f5419c7f\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+92            <meta-data
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\83f2438f50472f33432113b9f5419c7f\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\83f2438f50472f33432113b9f5419c7f\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+94                android:value="androidx.startup" />
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\83f2438f50472f33432113b9f5419c7f\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.lifecycle:lifecycle-process:2.9.2] C:\Users\Administrator\.gradle\caches\8.13\transforms\ac212d54314879a67dacd71b42a6ade6\transformed\lifecycle-process-2.9.2\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+96-->[androidx.lifecycle:lifecycle-process:2.9.2] C:\Users\Administrator\.gradle\caches\8.13\transforms\ac212d54314879a67dacd71b42a6ade6\transformed\lifecycle-process-2.9.2\AndroidManifest.xml:30:17-78
+97                android:value="androidx.startup" />
+97-->[androidx.lifecycle:lifecycle-process:2.9.2] C:\Users\Administrator\.gradle\caches\8.13\transforms\ac212d54314879a67dacd71b42a6ade6\transformed\lifecycle-process-2.9.2\AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+100                android:value="androidx.startup" />
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+101        </provider>
+102
+103        <receiver
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+104            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+105            android:directBootAware="false"
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+106            android:enabled="true"
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+107            android:exported="true"
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+108            android:permission="android.permission.DUMP" >
+108-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+110                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+113                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+116                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+119                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a9b70e2b2acfbcfb1880f84d27892170\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+120            </intent-filter>
+121        </receiver>
+122    </application>
+123
+124</manifest>
